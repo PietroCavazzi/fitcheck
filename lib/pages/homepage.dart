@@ -9,16 +9,7 @@ class MyHomePage extends StatelessWidget {
     return Scaffold(
       drawer: UserPage(),
       appBar: AppBar(
-        title:Row( 
-    children: [
-      Image.asset(
-        'image/logo.png',
-        height: 65,
-      ),
-      SizedBox(width: 10),
-      Text("FitCheck"),
-    ],
-  ),
+        title: const Text("FitCheck"),
         backgroundColor: const Color.fromARGB(255, 126, 57, 52),
       ),
       body: const Padding(
